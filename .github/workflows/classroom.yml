@@ -104,6 +104,122 @@ jobs:
         comparison-method: contains
         timeout: 10
         max-score: 2
+    - name: CH05PE08 Test 1
+      id: ch05pe08-test-1
+      uses: classroom-resources/autograding-io-grader@v1
+      with:
+        test-name: CH05PE08 Test 1
+        setup-command: g++ CH05PE08.cpp -o test
+        command: "./test"
+        input: 6 12
+        expected-output: |-
+          Odd integers between 6 and 12 are:
+          7 9 11
+          Sum of even integers between 6 and 12 = 36
+          Number Square of Number
+          1 1
+          2 4
+          3 9
+          4 16
+          5 25
+          6 36
+          7 49
+          8 64
+          9 81
+          10 100
+
+          Sum of the squares of odd integers between 6 and 12 = 251
+          Upper case letters are: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
+        comparison-method: contains
+        timeout: 10
+        max-score: 2
+    - name: CH05PE08 Test 2
+      id: ch05pe08-test-2
+      uses: classroom-resources/autograding-io-grader@v1
+      with:
+        test-name: CH05PE08 Test 2
+        setup-command: g++ CH05PE08.cpp -o test
+        command: "./test"
+        input: 9 15
+        expected-output: |-
+          Odd integers between 9 and 15 are:
+          9 11 13 15
+          Sum of even integers between 9 and 15 = 36
+          Number Square of Number
+          1 1
+          2 4
+          3 9
+          4 16
+          5 25
+          6 36
+          7 49
+          8 64
+          9 81
+          10 100
+
+          Sum of the squares of odd integers between 9 and 15 = 596
+          Upper case letters are: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
+        comparison-method: contains
+        timeout: 10
+        max-score: 2
+    - name: CH05PE10 Test 1
+      id: ch05pe10-test-1
+      uses: classroom-resources/autograding-io-grader@v1
+      with:
+        test-name: CH05PE10 Test 1
+        setup-command: g++ CH05PE10.cpp -o test
+        command: "./test"
+        input: 6 12
+        expected-output: |-
+          Odd integers between 6 and 12 are:
+          7 9 11
+          Sum of even integers between 6 and 12 = 36
+          Number Square of Number
+          1 1
+          2 4
+          3 9
+          4 16
+          5 25
+          6 36
+          7 49
+          8 64
+          9 81
+          10 100
+
+          Sum of the squares of odd integers between 6 and 12 = 251
+          Upper case letters are: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
+        comparison-method: contains
+        timeout: 10
+        max-score: 2
+    - name: CH05PE10 Test 2
+      id: ch05pe10-test-2
+      uses: classroom-resources/autograding-io-grader@v1
+      with:
+        test-name: CH05PE10 Test 2
+        setup-command: g++ CH05PE10.cpp -o test
+        command: "./test"
+        input: 9 15
+        expected-output: |-
+          Odd integers between 9 and 15 are:
+          9 11 13 15
+          Sum of even integers between 9 and 15 = 36
+          Number Square of Number
+          1 1
+          2 4
+          3 9
+          4 16
+          5 25
+          6 36
+          7 49
+          8 64
+          9 81
+          10 100
+
+          Sum of the squares of odd integers between 9 and 15 = 596
+          Upper case letters are: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
+        comparison-method: contains
+        timeout: 10
+        max-score: 2
     - name: Autograding Reporter
       uses: classroom-resources/autograding-grading-reporter@v1
       env:
@@ -114,5 +230,9 @@ jobs:
         CH05PE06-TEST-2_RESULTS: "${{steps.ch05pe06-test-2.outputs.result}}"
         CH05PE06-TEST-3_RESULTS: "${{steps.ch05pe06-test-3.outputs.result}}"
         CH05PE06-TEST-4_RESULTS: "${{steps.ch05pe06-test-4.outputs.result}}"
+        CH05PE08-TEST-1_RESULTS: "${{steps.ch05pe08-test-1.outputs.result}}"
+        CH05PE08-TEST-2_RESULTS: "${{steps.ch05pe08-test-2.outputs.result}}"
+        CH05PE10-TEST-1_RESULTS: "${{steps.ch05pe10-test-1.outputs.result}}"
+        CH05PE10-TEST-2_RESULTS: "${{steps.ch05pe10-test-2.outputs.result}}"
       with:
-        runners: ch05pe02-test-1,ch05pe02-test-2,ch05pe02-test-3,ch05pe06-test-1,ch05pe06-test-2,ch05pe06-test-3,ch05pe06-test-4
+        runners: ch05pe02-test-1,ch05pe02-test-2,ch05pe02-test-3,ch05pe06-test-1,ch05pe06-test-2,ch05pe06-test-3,ch05pe06-test-4,ch05pe08-test-1,ch05pe08-test-2,ch05pe10-test-1,ch05pe10-test-2
