@@ -49,11 +49,40 @@ jobs:
         comparison-method: contains
         timeout: 10
         max-score: 2
+    - name: CH05PE06 Test 1
+      id: ch05pe06-test-1
+      uses: classroom-resources/autograding-io-grader@v1
+      with:
+        test-name: CH05PE06 Test 1
+        setup-command: g++ CH05PE06 -o test
+        command: "./test"
+        input: '1'
+        expected-output: You must enter an integer greater than 1. Execute program
+          again.
+        comparison-method: contains
+        timeout: 10
+        max-score: 2
+    - name: CH05PE06 Test 2
+      id: ch05pe06-test-2
+      uses: classroom-resources/autograding-io-grader@v1
+      with:
+        test-name: CH05PE06 Test 2
+        setup-command: g++ CH05PE06.cpp -o test
+        command: "./test"
+        input: '2'
+        expected-output: |-
+          The number you entered is: 2
+          It is a prime number.
+        comparison-method: contains
+        timeout: 10
+        max-score: 2
     - name: Autograding Reporter
       uses: classroom-resources/autograding-grading-reporter@v1
       env:
         CH05PE02-TEST-1_RESULTS: "${{steps.ch05pe02-test-1.outputs.result}}"
         CH05PE02-TEST-2_RESULTS: "${{steps.ch05pe02-test-2.outputs.result}}"
         CH05PE02-TEST-3_RESULTS: "${{steps.ch05pe02-test-3.outputs.result}}"
+        CH05PE06-TEST-1_RESULTS: "${{steps.ch05pe06-test-1.outputs.result}}"
+        CH05PE06-TEST-2_RESULTS: "${{steps.ch05pe06-test-2.outputs.result}}"
       with:
-        runners: ch05pe02-test-1,ch05pe02-test-2,ch05pe02-test-3
+        runners: ch05pe02-test-1,ch05pe02-test-2,ch05pe02-test-3,ch05pe06-test-1,ch05pe06-test-2
