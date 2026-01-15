@@ -1,5 +1,6 @@
+[![Open in Codespaces](https://classroom.github.com/assets/launch-codespace-2972f46106e565e64193e422d61a12cf1da4916b45550586e14ef0a7c637dd04.svg)](https://classroom.github.com/open-in-codespaces?assignment_repo_id=22247007)
 # CSCI124-CH05-EXERCISES
-Programming Exercises From C++ Programming: From Problem Analysis to Program Design by DS Malik  
+Programming Exercises From C++ Programming: From Problem Analysis to Program Design by DS Malik   
 ## CH05PE02 Instructions  
 The value of *π* can be approximated by using the following series:
 
@@ -7,7 +8,7 @@ The value of *π* can be approximated by using the following series:
 
 The program in *CH05PE02.cpp* uses this series to find the approximate value of *π*. However, the statements are in the incorrect order, and there is also a bug in this program. 
 
-Rearrange the statements and remove the bug so that this program can be used to approximate *π*.  
+Rearrange the statements and remove the bug so that this program can be used to approximate *π*.
 ### CH05PE02 Test 1  
 **Input:**  
 3  
@@ -63,51 +64,31 @@ Write a program that uses `while` loops to perform the following steps:
 4. Output the numbers and their squares between **1** and **10**.
 5. Output the sum of the square of the odd numbers between `firstNum` and `secondNum`, including them if they are odd, as before.  
 6. Output all uppercase letters.
- * Separate each letter with a space
+ * Separate each letter with a space  
+### Formatting Hint:
+Make changes to the following code to make sure you match the formatting required for the output.
+```
+  cout << "Number    Square of Number" << endl;
+	counter = 1;
+	while (counter <= 10)
+	{
+		cout << setw(4) << "Number" << setw(18) 
+             << "Square of Number" << endl;
+		counter++;
+	}
+  ```
 ### CH05PE08 Test 1  
 **Input:**  
 6 12  
 **Output:**  
-Odd integers between 6 and 12 are:   
-7 9 11  
-Sum of even integers between 6 and 12 = 36  
-Number    Square of Number  
-   1                 1  
-   2                 4  
-   3                 9  
-   4                16  
-   5                25  
-   6                36  
-   7                49  
-   8                64  
-   9                81  
-  10               100  
-  
-Sum of the squares of odd integers between 6 and 12 = 251  
-Upper case letters are: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z 
+![Output for test 1](assets/Output1.png)
 ### CH05PE08 Test 2  
 **Input:**  
 9 15   
 **Output:**  
-Odd integers between 9 and 15 are:  
-9 11 13 15  
-Sum of even integers between 9 and 15 = 36  
-Number    Square of Number  
-   1                 1  
-   2                 4  
-   3                 9  
-   4                16  
-   5                25  
-   6                36  
-   7                49  
-   8                64  
-   9                81  
-  10               100  
-  
-Sum of the squares of odd integers between 9 and 15 = 596  
-Upper case letters are: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z 
+![Output for test 2](assets/Output2.png)
 ## CH05PE10 Instructions  
-**note, the only difference between CH05PE08 and CH05PE10 is the choice of `do...while` loops here, and `while` loops in CH05PE08.  What changes do you need to make to your code from CH05PE08?**
+**note, the only difference between CH05PE08 and CH05PE10 is the choice of `do...while` loops here, and `while` loops in CH05PE08.  What changes do you need to make to your code from CH05PE08?  Keep the same formatting from the hint above.**
 Write a program that uses `do`...`while` loops to perform the following steps:
 1. Prompt the user to input two integers: `firstNum` and `secondNum`
  * (`firstNum` must be less than `secondNum`).
@@ -121,41 +102,9 @@ Write a program that uses `do`...`while` loops to perform the following steps:
 **Input:**  
 6 12  
 **Output:**  
-Odd integers between 6 and 12 are:   
-7 9 11  
-Sum of even integers between 6 and 12 = 36  
-Number    Square of Number  
-   1                 1  
-   2                 4  
-   3                 9  
-   4                16  
-   5                25  
-   6                36  
-   7                49  
-   8                64  
-   9                81  
-  10               100  
-  
-Sum of the squares of odd integers between 6 and 12 = 251  
-Upper case letters are: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z 
+![Output for test 1](assets/Output1.png)
 ### CH05PE10 Test 2  
 **Input:**  
 9 15   
 **Output:**  
-Odd integers between 9 and 15 are:  
-9 11 13 15  
-Sum of even integers between 9 and 15 = 36  
-Number    Square of Number  
-   1                 1  
-   2                 4  
-   3                 9  
-   4                16  
-   5                25  
-   6                36  
-   7                49  
-   8                64  
-   9                81  
-  10               100  
-  
-Sum of the squares of odd integers between 9 and 15 = 596  
-Upper case letters are: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z 
+![Output for test 2](assets/Output2.png)
