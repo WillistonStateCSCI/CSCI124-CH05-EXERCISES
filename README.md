@@ -108,3 +108,5 @@ Write a program that uses `do`...`while` loops to perform the following steps:
 9 15   
 **Output:**  
 ![Output for test 2](assets/Output2.png)
+**Output:**  
+![Output for test 2](assets/Output2.png)
